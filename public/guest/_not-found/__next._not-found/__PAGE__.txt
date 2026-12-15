@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/guest/_next/static/chunks/3_o79p7wo3zfx.js"
+4:"/guest/_next/static/chunks/3bm3k2mk1dsx4.js"
+5:"/guest/_next/static/chunks/1tsx27hg_laz8.js"
+6:"/guest/_next/static/chunks/3nl4s5yknwry2.js"
+7:"/guest/_next/static/chunks/42qcyjm3mqs7m.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:I[22016,["$3","$4","$5","$6","$7"],""]
+f:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3","$4","$5","$6","$7"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4","$5","$6","$7"],"$15"]
+17:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"container-page py-16 lg:py-24","children":["$","div",null,{"className":"mx-auto max-w-[40.1875rem] rounded-[0.625rem] bg-cream px-6 py-14 text-center sm:px-12 lg:py-20","children":[["$","p",null,{"className":"mb-0 leading-6 font-semibold tracking-[0.1875rem] text-default","children":"Error 404"}],["$","h1",null,{"className":"mt-2 mb-0 text-[2.5rem] leading-[1.2] font-bold text-primary sm:text-[3.25rem]","children":"Page not found"}],["$","p",null,{"className":"mx-auto mt-4 mb-0 max-w-[28rem] text-lg leading-6 font-medium text-default","children":"The page you are looking for has been moved or no longer exists. Let's get you back to the collection."}],["$","$Le",null,{"href":"/","className":"btn mt-10 btn-lg btn-primary","children":"Back to home"}]]}]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$c"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found – Furniro"}],["$","meta","1",{"name":"description","content":"Discover modern furniture for every room. Shop chairs, sofas, lamps and décor from Furniro."}],["$","link","2",{"rel":"icon","href":"/guest/icon.svg?icon.1roh_ojmcrffw.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$c"}},"u":"$@19","b":"ZEkWBYNmvjOjX_SzZ8ZfX"}
+11:null
+19:true
+c:300
+c:C
+a:"$undefined"
+18:"$undefined"
+12:"$undefined"
